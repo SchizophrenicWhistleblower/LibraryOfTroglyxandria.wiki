@@ -2,7 +2,7 @@
 
 ***
 
-### Information posted here has been gathered and confirmed by the "Whistleblower", the main figure responsible for bringing the existence of the Troglobytes to light. New additions to the archives will be vetted by the Whistleblower with commentaries from appropriate Troglobte World Scribes.
+### Information posted here has been gathered and confirmed by the "Whistleblower", the main figure responsible for bringing the existence of the Troglobytes to light. New additions to the archives will be vetted by the Whistleblower with commentaries from appropriate Troglobyte World Scribes.
 
 
 ***
