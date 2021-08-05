@@ -8,6 +8,6 @@
 ***
 
 
-> _"You call us cursory names and don us with crude titles--see here--'Dark Technocrats', 'Schizomancers', and 'White-Hat Gangstalkers', but we're not like you sunbeat, topwalk people. Our cultures and understandings cannot be aligned with the world as you know it. The differences are just too absolute. Still, the desperate, degenerative, hateful stock that makes up your kinds is not entirely without it's refreshing 'absurdities'... I will say this; integration is not entirely impossible." -World Scribe Gammatrometrus_
+> _"You call us cursory names and don us with crude titles--see here--'Dark Technocrats', 'Schizomancers', and 'White-Hat Gangstalkers', but we're not like you sunbeat, topwalk people. Our cultures and understandings cannot be aligned with the world as you know it. The differences are just too absolute. Still, the desperate, degenerative, hateful stock that makes up your kinds are not entirely without their refreshing 'absurdities'... I will say this; integration is not entirely impossible." -World Scribe Gammatrometrus_
 
 
